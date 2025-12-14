@@ -1,0 +1,258 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Bracelets</title>
+
+    <style>
+        .container {
+            text-align: center;
+            margin: 0 20%;
+            padding: 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0, 0.2);
+            background: white;
+        }
+
+        #back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: darkslateblue;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+            #back-to-top:hover {
+                background-color: slateblue;
+            }
+
+        #sale {
+            background-color: darkslateblue;
+            color: white;
+            font-size: 20px;
+            border-radius: 10px 10px 0 0;
+            padding: 10px 0;
+        }
+
+            #sale a {
+                color: white;
+            }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+            .menu nav:first-of-type {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .menu nav:last-of-type {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 32px;
+            }
+
+            .menu img {
+                width: 200px;
+                height: auto;
+            }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .menu nav a {
+            text-decoration: none;
+            font-size: 18px;
+            color: black;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+            .menu nav a:hover {
+                background-color: darkslateblue;
+                color: white;
+                transform: scale(1.05);
+            }
+
+        .menu a img {
+            width: 40px;
+            height: 40px;
+        }
+
+        img {
+            height: 200px;
+            width: 100%;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            position: relative;
+            align-content: center;
+            width: 30%;
+            border-radius: 10px;
+            border: 2px solid darkslateblue;
+            padding: 20px;
+            margin: 20px;
+        }
+
+            .product h2 {
+                color: white;
+                padding: 10px;
+                border-radius: 10px;
+                background-color: darkslateblue;
+            }
+
+        .promo {
+            color: red;
+        }
+
+        .promo-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: rgba(255, 0, 0, 0.9);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .product img {
+            height: 300px;
+            width: 90%;
+        }
+
+        #contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 20px;
+            text-align: left;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+            .contact-item img {
+                width: 24px;
+                height: 24px;
+            }
+
+
+        #special {
+            background-color: darkslateblue;
+            color: white;
+            padding: 10px;
+            border-radius: 0 0 10px 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <a href="#top" id="back-to-top">Връщане в началото↑</a>
+        <div id="sale">
+            XMAS SALE ДО -50%! <a href="page7.html">Виж тук</a>
+        </div>
+
+        <div class="menu">
+            <nav>
+                <a href="page1.html">Гривни</a>
+                <a href="page2.html">Пръстени</a>
+                <a href="page3.html">Часовници</a>
+            </nav>
+
+            <img src="Images/logo.jpg" alt="logo" />
+
+            <nav>
+                <a href="page4.html"><img src="Images/profile.png" alt="profileIcon" /></a>
+                <a href="page5.html"><img src="Images/like.png" alt="likeIcon" /></a>
+                <a href="page6.html"><img src="Images/bag.png" alt="bagIcon" /></a>
+            </nav>
+        </div>
+        <img src="Images/pandora.jpg" alt="pandora" />
+        <div class="products">
+            <div class="product">
+                <img src="Images/bracelet1.jpg" alt="bracelet1" />
+                <h2>Tous</h2>
+                <p>Гривна · Златист · Hеръждаема стомана</p>
+                <p>149.90 лв./76.64 €</p>
+            </div>
+            <div class="product">
+                <img src="Images/bracelet2.jpg" alt="bracelet2" />
+                <h2>Coach</h2>
+                <p>Гривна · Златист · Mетал</p>
+                <p>219.90 лв./112.43 €</p>
+            </div>
+            <div class="product">
+                <div class="promo-badge">-10%</div>
+                <img src="Images/bracelet3.jpg" alt="bracelet3" />
+                <h2>Guess</h2>
+                <p>Гривна · Златист · Mесинг</p>
+                <p class="promo">91.90 лв./46.99 €</p>
+            </div>
+            <div class="product">
+                <img src="Images/bracelet4.jpg" alt="bracelet4" />
+                <h2>Tory Burch</h2>
+                <p>Гривна · Златист · Позлатено сребро</p>
+                <p>199.90 лв./102.21 €</p>
+            </div>
+            <div class="product">
+                <img src="Images/bracelet5.jpg" alt="bracelet5" />
+                <h2>
+                    Swarovski
+                </h2>
+                <p>Гривна · Сребрист · Mетал</p>
+                <p>503.90 лв./257.64 €</p>
+            </div>
+            <div class="product">
+                <div class="promo-badge">-25%</div>
+                <img src="Images/bracelet6.jpg" alt="bracelet6" />
+                <h2>Coach</h2>
+                <p>Гривна · Златист · Hеръждаема стомана</p>
+                <p class="promo">105.90 лв./54.15 €</p>
+            </div>
+
+        </div>
+        <hr style="height:5px;background-color:darkslateblue;border:none" />
+        <footer>
+            <div id="contacts">
+                <h2>Контакти</h2>
+                <div class="contact-item">
+                    <img src="Images/phone.png" alt="phone">0897845663
+                </div>
+                <div class="contact-item">
+                    <img src="Images/email.png" alt="email">answear@gmail.com
+                </div>
+                <div class="contact-item">
+                    <img src="Images/maps.png" alt="maps">Ул. "Самоковско шосе" 107, София 1138
+                </div>
+            </div>
+            <div id="special">&copy; 2025 Answear</div>
+        </footer>
+    </div>
+</body>
+</html>

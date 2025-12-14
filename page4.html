@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Login/Registration</title>
+    <style>
+        .container {
+            text-align: center;
+            margin: 0 20%;
+            padding: 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            background: white;
+        }
+
+        #sale {
+            background-color: darkslateblue;
+            color: white;
+            font-size: 20px;
+            border-radius: 10px 10px 0 0;
+            padding: 10px 0;
+        }
+
+            #sale a {
+                color: white;
+            }
+
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+            form input[type="text"],
+            form input[type="email"],
+            form input[type="password"] {
+                width: 90%;
+                padding: 10px;
+                font-size: 16px;
+                border-radius: 6px;
+                border: 1px solid #ccc;
+            }
+
+            form input[type="button"] {
+                width: 95%;
+                padding: 10px;
+                font-size: 16px;
+                border-radius: 6px;
+                border: none;
+                background-color: darkslateblue;
+                color: white;
+                cursor: pointer;
+            }
+
+                form input[type="button"]:hover {
+                    background-color: slateblue;
+                    transform: scale(1.03);
+                }
+
+        #contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 20px;
+            text-align: left;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            word-break: break-word;
+        }
+
+            .contact-item img {
+                width: 24px;
+                height: 24px;
+            }
+
+        #special {
+            background-color: darkslateblue;
+            color: white;
+            padding: 10px;
+            border-radius: 0 0 10px 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div id="sale">
+            Върни се към началната страница <a href="index.html">Тук</a>
+        </div>
+
+        <form>
+            <h2>Регистрация / Вход</h2>
+            <input type="text" id="name" placeholder="Име" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Парола" required>
+            <input type="button" value="Влез" onclick="enter()">
+            <input type="button" value="Регистрирай се" onclick="registerUser()">
+        </form>
+        <footer>
+            <div id="contacts">
+                <h2>Контакти</h2>
+                <div class="contact-item">
+                    <img src="Images/phone.png" alt="phone">0897845663
+                </div>
+                <div class="contact-item">
+                    <img src="Images/email.png" alt="email">answear@gmail.com
+                </div>
+                <div class="contact-item">
+                    <img src="Images/maps.png" alt="maps">Ул. "Самоковско шосе" 107, София 1138
+                </div>
+            </div>
+            <div id="special">&copy; 2025 Answear</div>
+        </footer>
+
+    </div>
+
+    <script>
+        function enter() {
+            alert("Влезнахте успешно!");
+        }
+
+        function registerUser() {
+            alert("Регистрирахте се успешно!");
+        }
+    </script>
+
+</body>
+</html>

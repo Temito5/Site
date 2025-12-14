@@ -1,0 +1,307 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>XMas Sale</title>
+
+    <style>
+        .container {
+            text-align: center;
+            margin: 0 20%;
+            padding: 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            background: white;
+        }
+
+        #sale {
+            background-color: darkslateblue;
+            color: white;
+            font-size: 20px;
+            border-radius: 10px 10px 0 0;
+            padding: 10px 0;
+        }
+
+            #sale a {
+                color: white;
+            }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+            .menu nav:first-of-type,
+            .menu nav:last-of-type {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .menu img {
+                width: 200px;
+                height: auto;
+            }
+
+        nav a {
+            text-decoration: none;
+            font-size: 18px;
+            color: black;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+            nav a:hover {
+                background-color: darkslateblue;
+                color: white;
+                transform: scale(1.05);
+            }
+
+        .menu a img {
+            width: 40px;
+            height: 40px;
+        }
+
+        img {
+            height: 200px;
+            width: 100%;
+        }
+
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: separate;
+            border-spacing: 0;
+            font-size: 16px;
+            border: 2px solid darkslateblue;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid lightgray;
+        }
+
+        .table-header {
+            background-color: darkslateblue;
+            color: white;
+            font-size: 18px;
+        }
+
+        .category {
+            background: lightgray;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .product-row {
+            background: whitesmoke;
+            font-weight: bold;
+        }
+
+        .price-new {
+            color: darkred;
+            font-weight: bold;
+        }
+
+        #promo-text {
+            padding: 20px;
+            width: 85%;
+            margin: 20px auto;
+            font-size: 16px;
+            text-align: center;
+            background: lightsteelblue;
+            border-radius: 10px;
+        }
+
+        #month {
+            padding: 20px;
+            width: 85%;
+            margin: 20px auto;
+            font-size: 16px;
+            text-align: center;
+            border: 2px solid darkslateblue;
+            border-radius: 10px;
+        }
+        li {
+            padding: 5px;
+            margin: 10px auto;
+            border: 2px solid darkslateblue;
+            border-radius: 10px;
+        }
+        h2 {
+            text-align: center;
+        }
+        ul {
+            text-align: center;
+            list-style-type:none;
+        }
+
+        #contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 20px;
+            text-align: left;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+            .contact-item img {
+                width: 24px;
+                height: 24px;
+            }
+
+        #special {
+            background-color: darkslateblue;
+            color: white;
+            padding: 10px;
+            border-radius: 0 0 10px 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div id="sale">
+            Върни се към началната страница <a href="index.html">Тук</a>
+        </div>
+
+        <div class="menu">
+            <nav>
+                <a href="page1.html">Гривни</a>
+                <a href="page2.html">Пръстени</a>
+                <a href="page3.html">Часовници</a>
+            </nav>
+
+            <img src="Images/logo.jpg" alt="logo" />
+
+            <nav>
+                <a href="page4.html"><img src="Images/profile.png" alt="profileIcon" /></a>
+                <a href="page5.html"><img src="Images/like.png" alt="likeIcon" /></a>
+                <a href="page6.html"><img src="Images/bag.png" alt="bagIcon" /></a>
+            </nav>
+        </div>
+
+        <img src="Images/xmas.png" alt="xmas" />
+
+        <h2>🎁 Специални Коледни Оферти</h2>
+
+        <table>
+            <tr class="table-header">
+                <th colspan="4">🎄 Коледни намаления – Гривни, Пръстени и Часовници 🎄</th>
+            </tr>
+
+            <tr>
+                <th>Продукт</th>
+                <th>Стара цена</th>
+                <th>Нова цена</th>
+                <th>Отстъпка</th>
+            </tr>
+
+            <tr class="category"><td colspan="4">✨ Гривни – Коледни промоции</td></tr>
+
+            <tr class="product-row">
+                <td rowspan="2">🎀 Гривна Silver Snow</td>
+                <td>149 лв</td>
+                <td class="price-new">99 лв</td>
+                <td>-33%</td>
+            </tr>
+
+            <tr>
+                <td>119 лв</td>
+                <td class="price-new">89 лв</td>
+                <td>-25%</td>
+            </tr>
+
+            <tr>
+                <td>Гривна Crystal Star</td>
+                <td>120 лв</td>
+                <td class="price-new">69 лв</td>
+                <td>-50%</td>
+            </tr>
+
+            <tr class="category"><td colspan="4">💍 Пръстени – Специални оферти</td></tr>
+
+            <tr>
+                <td>Пръстен Winter Shine</td>
+                <td>139 лв</td>
+                <td class="price-new">99 лв</td>
+                <td>-29%</td>
+            </tr>
+
+            <tr>
+                <td>Пръстен Golden Ice</td>
+                <td>199 лв</td>
+                <td class="price-new">149 лв</td>
+                <td>-25%</td>
+            </tr>
+
+            <tr class="category"><td colspan="4">⌚ Часовници – Коледни намаления</td></tr>
+
+            <tr class="product-row">
+                <td rowspan="2">⌚ Часовник Elegant Frost (2 модела)</td>
+                <td>249 лв</td>
+                <td class="price-new">189 лв</td>
+                <td>-24%</td>
+            </tr>
+
+            <tr>
+                <td>279 лв</td>
+                <td class="price-new">199 лв</td>
+                <td>-28%</td>
+            </tr>
+
+            <tr>
+                <td>Часовник Midnight Silver</td>
+                <td>329 лв</td>
+                <td class="price-new">249 лв</td>
+                <td>-24%</td>
+            </tr>
+        </table>
+
+        <div id="promo-text">
+            Коледният сезон е идеалният момент да зарадвате себе си или любим човек с елегантно бижу.
+            Всички модели са налични в ограничени количества и пристигат в подаръчна опаковка.
+
+            <br><br>
+            🎄 Весели празници!
+        </div>
+        <div id="month">
+            <h2>Годишен календар на намаленията</h2>
+            <ul>
+                <li>Януари - до -50%</li>
+                <li>Февруари - романтични подаръци</li>
+                <li>Април - празнични оферти</li>
+                <li>Декември - коледни намаления</li>
+            </ul>
+        </div>
+       
+        <hr style="height:5px;background-color:darkslateblue;border:none" />
+
+        <footer>
+            <div id="contacts">
+                <h2>Контакти</h2>
+                <div class="contact-item">
+                    <img src="Images/phone.png" alt="phone">0897845663
+                </div>
+                <div class="contact-item">
+                    <img src="Images/email.png" alt="email">answear@gmail.com
+                </div>
+                <div class="contact-item">
+                    <img src="Images/maps.png" alt="maps">Ул. "Самоковско шосе" 107, София 1138
+                </div>
+            </div>
+            <div id="special">&copy; 2025 Answear</div>
+        </footer>
+    </div>
+</body>
+</html>

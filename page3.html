@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Watches</title>
+
+    <style>
+        .container {
+            text-align: center;
+            margin: 0 20%;
+            padding: 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0, 0.2);
+            background: white;
+        }
+
+        #back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: darkslateblue;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+            #back-to-top:hover {
+                background-color: slateblue;
+            }
+
+        #sale {
+            background-color: darkslateblue;
+            color: white;
+            font-size: 20px;
+            border-radius: 10px 10px 0 0;
+            padding: 10px 0;
+        }
+
+            #sale a {
+                color: white;
+            }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+            .menu nav:first-of-type {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .menu nav:last-of-type {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 32px;
+            }
+
+            .menu img {
+                width: 200px;
+                height: auto;
+            }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .menu nav a {
+            text-decoration: none;
+            font-size: 18px;
+            color: black;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+            .menu nav a:hover {
+                background-color: darkslateblue;
+                color: white;
+                transform: scale(1.05);
+            }
+
+        .menu a img {
+            width: 40px;
+            height: 40px;
+        }
+
+        img {
+            height: 200px;
+            width: 100%;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            position: relative;
+            align-content: center;
+            width: 30%;
+            border-radius: 10px;
+            border: 2px solid darkslateblue;
+            padding: 20px;
+            margin: 20px;
+        }
+
+            .product h2 {
+                color: white;
+                padding: 10px;
+                border-radius: 10px;
+                background-color: darkslateblue;
+            }
+
+        .promo {
+            color: red;
+        }
+
+        .promo-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: rgba(255, 0, 0, 0.9);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .product img {
+            height: 300px;
+            width: 90%;
+        }
+
+        #contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 20px;
+            text-align: left;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+            .contact-item img {
+                width: 24px;
+                height: 24px;
+            }
+
+
+        #special {
+            background-color: darkslateblue;
+            color: white;
+            padding: 10px;
+            border-radius: 0 0 10px 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <a href="#top" id="back-to-top">Връщане в началото↑</a>
+        <div id="sale">
+            XMAS SALE ДО -50%! <a href="page7.html">Виж тук</a>
+        </div>
+
+        <div class="menu">
+            <nav>
+                <a href="page1.html">Гривни</a>
+                <a href="page2.html">Пръстени</a>
+                <a href="page3.html">Часовници</a>
+            </nav>
+
+            <img src="Images/logo.jpg" alt="logo" />
+
+            <nav>
+                <a href="page4.html"><img src="Images/profile.png" alt="profileIcon" /></a>
+                <a href="page5.html"><img src="Images/like.png" alt="likeIcon" /></a>
+                <a href="page6.html"><img src="Images/bag.png" alt="bagIcon" /></a>
+            </nav>
+        </div>
+        <img src="Images/rolex.jpg" alt="rolex" />
+        <div class="products">
+            <div class="product">
+                <img src="Images/watch1.jpg" alt="watch1" />
+                <h2>Liu Jo</h2>
+                <p>Часовник · Сребрист</p>
+                <p>489.90 лв./250.48 €</p>
+            </div>
+            <div class="product">
+                <div class="promo-badge">-20%</div>
+                <img src="Images/watch2.jpg" alt="watch2" />
+                <h2>Liu Jo</h2>
+                <p>Часовник · Сребрист</p>
+                <p class="promo">239.90 лв./122.66 €</p>
+            </div>
+            <div class="product">
+                <div class="promo-badge">-10%</div>
+                <img src="Images/watch3.jpg" alt="watch3" />
+                <h2>Emporio Armani</h2>
+                <p>Часовник · Златист</p>
+                <p class="promo">419.90 лв./214.69 €</p>
+            </div>
+            <div class="product">
+                <img src="Images/watch4.jpg" alt="watch4" />
+                <h2>Michael Kors</h2>
+                <p>Часовник · Златист</p>
+                <p>559.90 лв./286.27 €</p>
+            </div>
+            <div class="product">
+                <div class="promo-badge">-5%</div>
+                <img src="Images/watch5.jpg" alt="watch5" />
+                <h2>
+                    Liu Jo
+                </h2>
+                <p>
+                    Часовник · Позлатено с розово злато
+                </p>
+                <p class="promo">503.90 лв./257.64 €</p>
+            </div>
+            <div class="product">
+                <div class="promo-badge">-25%</div>
+                <img src="Images/watch6.jpg" alt="watch6" />
+                <h2>Michael Kors</h2>
+                <p>Часовник · Сребрист</p>
+                <p class="promo">669.90 лв./342.51 €</p>
+            </div>
+
+        </div>
+        <hr style="height:5px;background-color:darkslateblue;border:none" />
+
+        <footer>
+            <div id="contacts">
+                <h2>Контакти</h2>
+                <div class="contact-item">
+                    <img src="Images/phone.png" alt="phone">0897845663
+                </div>
+                <div class="contact-item">
+                    <img src="Images/email.png" alt="email">answear@gmail.com
+                </div>
+                <div class="contact-item">
+                    <img src="Images/maps.png" alt="maps">Ул. "Самоковско шосе" 107, София 1138
+                </div>
+            </div>
+            <div id="special">&copy; 2025 Answear</div>
+        </footer>
+    </div>
+</body>
+</html>
